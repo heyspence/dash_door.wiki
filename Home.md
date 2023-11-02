@@ -1,10 +1,12 @@
-Welcome to the dash_door!
+Welcome to the DASHDOOR!
 
-#Dashdoor Proposal
+# DashDoor Proposal
 
 [Dashdoor]() (this link doesn't work yet)
 
 + [MVP list](mvp-list)
-+ [Schema](database-schema)
++ [Schema](schema)
 + [Routes](routes)
 + [Sample State](sample-state)
++ [Component Hierarchy](component-hierarchy)
++ [Wireframe](wireframe)
