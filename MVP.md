@@ -1,16 +1,18 @@
-Feature 1: Restaurants
-Feature 2: Cart -CRUD
-Feature 3: Reviews/Ratings - CRUD
-Feature 4: Search
-Feature 5: Order History
-Bonus: Restaurant Location - GOOGLE MAPS
-Bonus: Categories
+## Core Features
 
-Additional Features: 
+Feature 1: Restaurants <br/>
+Feature 2: Cart -CRUD <br/>
+Feature 3: Reviews/Ratings - CRUD <br/>
+Feature 4: Search <br/>
+Feature 5: Order History <br/>
+Bonus: Restaurant Location - GOOGLE MAPS <br/>
+Bonus: Categories <br/>
+
+### Additional Features: 
 * Mobile Friendly
 * Load Time
 
-Less Important  Features:
+### Less Important  Features:
 * Email notifications
 * Merchant Interface
 * Dasher Interface
