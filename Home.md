@@ -5,7 +5,7 @@ Welcome to the DASHDOOR!
 [Dashdoor]() (this link doesn't work yet)
 
 + [MVP list](mvp)
-+ [Schema](database_schema)
++ [Schema](database-schema)
 + [Routes](routes)
 + [Sample State](sample-state)
 + [Component Hierarchy](component-hierarchy)
