@@ -1,4 +1,4 @@
-Welcome to the DASHDOOR!
+Welcome to the DashDoor!
 
 # DashDoor Proposal
 
