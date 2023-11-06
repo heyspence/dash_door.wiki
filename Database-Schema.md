@@ -17,7 +17,7 @@
 + `has_many :orders`
 + `has_one :address`
 
-## `stores`
+## `restaurants`
 
 | Column Name   | Data Type | Details               |
 |---------------|-----------|-----------------------|
