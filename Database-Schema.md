@@ -15,7 +15,7 @@
 + index on `email, unique: true`
 + index on `session_token , unique: true`
 + `has_many :orders`
-+ `has_one :address'
++ `has_one :address`
 
 ## `stores`
 
