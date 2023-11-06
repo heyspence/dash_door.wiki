@@ -27,7 +27,7 @@
         country: "USA"
       },
     },
-    stores: {
+    restaurants: {
       1: {
         id: 1,
         name: "McDonalds",
