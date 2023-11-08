@@ -8,5 +8,5 @@ Welcome to the DashDoor!
 + [Schema](Database-Schema)
 + [Routes](routes)
 + [Sample State](sample-state)
-+ [Component Hierarchy](component-hierarchy)
-+ [Wireframe](wireframe)
++ [Backend Routes](backend-routes)
++ [Frontend Routes](frontend-routes)
