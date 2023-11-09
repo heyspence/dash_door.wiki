@@ -15,8 +15,6 @@
 
 + index on `email, unique: true`
 + index on `session_token , unique: true`
-+ `has_many :orders`
-+ `has_one :address`
 
 ## `restaurants`
 
@@ -31,12 +29,13 @@
 
 ## `menu_items`
 
-| Column Name   | Data Type | Details               |
-|---------------|-----------|-----------------------|
-| `id`          | integer   | not null, primary key |
-| `name`        | string    | not null              |
-| `price`       | float     | not null              |
-| `created_at`  | datetime  | not null              |
-| `updated_at`  | datetime  | not null              |
+| Column Name     | Data Type | Details               |
+|-----------------|-----------|-----------------------|
+| `id`            | integer   | not null, primary key |
+| `name`          | string    | not null              |
+| `price`         | float     | not null              |
+| `restaurant_id` | integer   | not null, foreign key |
+| `created_at`    | datetime  | not null              |
+| `updated_at`    | datetime  | not null              |
 
 + `belongs_to :restaurant`
