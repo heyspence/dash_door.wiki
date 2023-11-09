@@ -1,7 +1,7 @@
 ## Core Features
 Conveniently order meals, write reviews, and track order history with DashDoor.
 
-### Feature 1: User Auth (2 days)
+### Feature 1: User Auth (1 days)
 - Modal-style login
 - On screen error rendering
 
@@ -21,7 +21,7 @@ Conveniently order meals, write reviews, and track order history with DashDoor.
 - Search for restaurants from the home page
 - Autocomplete suggests restaurants based on your input
 
-### Feature 6: Order History (2 days)
+### Feature 6: Order History (1 days)
 - View previous order date and time
 - Write a review for the restaurant you ordered from
 
