@@ -12,18 +12,18 @@
       },
       2: {
         id: 2,
-        firstName: "Saselah",
-        lastName: "Heywood",
-        email: "saselah@gmail.com",
-        phoneNumber: 9717771485,
+        firstName: "Clarence",
+        lastName: "Smith",
+        email: "clarence@gmail.com",
+        phoneNumber: 1234567890,
         country: "USA"
       },
       3: {
         id: 3,
-        firstName: "Stuart",
-        lastName: "Heywood",
-        email: "stuart@gmail.com",
-        phoneNumber: 9717771485,
+        firstName: "Amin",
+        lastName: "Babar",
+        email: "amin@gmail.com",
+        phoneNumber: 0987654321,
         country: "USA"
       },
     },
