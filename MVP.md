@@ -1,31 +1,31 @@
 ## Core Features
 Conveniently order meals, write reviews, and track order history with DashDoor.
 
-### Feature 1: User Auth
+### Feature 1: User Auth (2 days)
 - Modal-style login
-- On screan error rendering
+- On screen error rendering
 
-### Feature 2: Restaurants
+### Feature 2: Restaurants (3 days)
 - Offer a glimpse of each restaurant via home page tiles
 - Click through to view associated menu items and reviews
 
-### Feature 3: Cart -CRUD
+### Feature 3: Cart -CRUD (2 days)
 - View selected menu items 
 - Adjust quantities and continue to checkout through a sidebar-style cart
 
-### Feature 4: Reviews/Ratings - CRUD
+### Feature 4: Reviews/Ratings - CRUD (2 days)
 - Average rating will appear on the top of each restaurant show page 
 - Restaurant reviews appear on a carousel below menu items
 
-### Feature 5: Search
+### Feature 5: Search (1 day)
 - Search for restaurants from the home page
 - Autocomplete suggests restaurants based on your input
 
-### Feature 6: Order History
+### Feature 6: Order History (2 days)
 - View previous order date and time
 - Write a review for the restaurant you ordered from
 
-### Feature 7: Render
+### Feature 7: Render (0.5 days)
 - Production configuration for render.com
 
 ### Feature 8: Production README
