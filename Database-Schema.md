@@ -27,7 +27,6 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-+ `has_one :address`
 + `has_many :menu_items`
 
 ## `menu_items`
