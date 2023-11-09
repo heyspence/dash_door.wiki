@@ -73,6 +73,6 @@
   errors: {
     login: ["Incorrect username or password"]
   },
-  session: { currentUserId: 25 }
+  session: { currentUserId: 3 }
 }
 ```
