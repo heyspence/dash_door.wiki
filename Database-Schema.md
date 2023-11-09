@@ -28,6 +28,7 @@
 | `updated_at`  | datetime  | not null              |
 
 + `has_one :address`
++ `has_many :menu_items`
 
 ## `menu_items`
 
@@ -39,4 +40,4 @@
 | `created_at`  | datetime  | not null              |
 | `updated_at`  | datetime  | not null              |
 
-+ `belongs_to :store`
++ `belongs_to :restaurant`
