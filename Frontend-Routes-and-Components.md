@@ -14,5 +14,5 @@
     + `MenuIndexItem`
   + `ReviewIndex`
     + `ReviewIndexItem`
-+ `/users/profile/edit`
++ `/users/edit`
   + `UserEditForm`
