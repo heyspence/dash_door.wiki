@@ -6,7 +6,6 @@ DashDoor combines the restaurant world with web technology, offering a platform 
 
 + [MVP](mvp)
 + [Schema](Database-Schema)
-+ [Routes](routes)
 + [Sample State](sample-state)
 + [Backend Routes](backend-routes)
 + [Frontend Routes](frontend-routes)
