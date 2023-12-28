@@ -1,6 +1,6 @@
 DashDoor combines the restaurant world with web technology, offering a platform where users can easily log in, order meals, and write reviews.
 
-# DashDoor Proposal
+# DashDoor Home
 
 [Dashdoor Live](https://dashdoor.spencerheywood.com/) 
 
