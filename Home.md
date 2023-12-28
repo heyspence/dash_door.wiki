@@ -2,7 +2,7 @@ DashDoor combines the restaurant world with web technology, offering a platform 
 
 # DashDoor Proposal
 
-[Dashdoor]() (this link doesn't work yet)
+[Dashdoor Live](https://dashdoor.spencerheywood.com/) 
 
 + [MVP](mvp)
 + [Schema](Database-Schema)
